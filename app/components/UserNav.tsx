@@ -56,7 +56,7 @@ export function UserNav({ firstname, lastname, email, image }: { firstname: stri
                     ))}
                 </DropdownMenuGroup>
                 <DropdownMenuSeparator />
-                <LogoutLink>
+                <LogoutLink postLogoutRedirectURL={process.env.KINDE_POST_LOGOUT_REDIRECT_URL}>
                     <DropdownMenuItem className="cursor-pointer">
                         <LogOut className="mr-2 h-4 w-4" />
                         <span>Sair</span>
